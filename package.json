@@ -1,3 +1,4 @@
+
 {
   "publisher": "charmingpark",
   "icon": "icon.png",
@@ -9,7 +10,8 @@
     "vscode": "^1.150.0"
   },
   "categories": [
-    "Themes"
+    "Themes",
+    "Extension Packs"
   ],
   "extensionPack": [
     "oderwat.indent-rainbow"
@@ -32,8 +34,5 @@
         "rgba(255,184,108,0.35)"
       ]
     }
-  },
-  "extensionPack": [
-    "oderwat.indent-rainbow"
-  ]
+  }
 }
