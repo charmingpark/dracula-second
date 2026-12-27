@@ -2,18 +2,21 @@
 {
   "publisher": "charmingpark",
   "icon": "icon.png",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "name": "dracula-second",
   "displayName": "Dracula Second",
-  "description": "A pastel-inspired Dracula color theme",
+  "description": "A pastel-inspired Dracula color theme with rainbow indentation guides",
   "engines": {
     "vscode": "^1.150.0"
   },
   "categories": [
-    "Themes",
-    "Extension Packs"
+    "Themes"
   ],
-  "extensionPack": [
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/charmingpark/dracula-second.git"
+  },
+  "extensionDependencies": [
     "oderwat.indent-rainbow"
   ],
   "contributes": {
@@ -25,8 +28,9 @@
       }
     ],
     "configurationDefaults": {
+      "editor.guides.indentation": false,
       "indentRainbow.indicatorStyle": "light",
-      "indentRainbow.lightIndicatorStyleLineWidth": 2,
+      "indentRainbow.lightIndicatorStyleLineWidth": 3,
       "indentRainbow.colors": [
         "rgba(255,121,198,0.35)",
         "rgba(189,147,249,0.35)",
