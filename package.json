@@ -1,8 +1,9 @@
 {
+  "icon": "icon.png",
+  "version": "0.0.2",
   "name": "dracula-second",
   "displayName": "Dracula Second",
   "description": "A pastel-inspired Dracula color theme",
-  "version": "0.0.1",
   "engines": {
     "vscode": "^1.150.0"
   },
