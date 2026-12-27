@@ -1,0 +1,21 @@
+{
+  "name": "dracula-second",
+  "displayName": "Dracula Second",
+  "description": "A pastel-inspired Dracula color theme",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.150.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Dracula Second",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Dracula Second-color-theme.json"
+      }
+    ]
+  }
+}
