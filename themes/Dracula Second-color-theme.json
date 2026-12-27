@@ -1248,7 +1248,7 @@
 			],
 			"settings": {
 				"foreground": "#8BE9FD",
-				"fontStyle": "normal"
+				"fontStyle": ""
 			}
 		},
 		{
@@ -1455,7 +1455,7 @@
 			],
 			"settings": {
 				"foreground": "#BD93F9",
-				"fontStyle": "regular"
+				"fontStyle": ""
 			}
 		},
 		{
@@ -1464,7 +1464,7 @@
 				"support.type.property-name"
 			],
 			"settings": {
-				"fontStyle": "regular"
+				"fontStyle": ""
 			}
 		},
 		{
@@ -1578,7 +1578,7 @@
 			],
 			"settings": {
 				"foreground": "#FF79C6",
-				"fontStyle": "regular"
+				"fontStyle": ""
 			}
 		},
 		{
@@ -1754,7 +1754,7 @@
 			],
 			"settings": {
 				"foreground": "#F8F8F2",
-				"fontStyle": "normal"
+				"fontStyle": ""
 			}
 		},
 		{
@@ -1816,7 +1816,7 @@
 			],
 			"settings": {
 				"foreground": "#BD93F9",
-				"fontStyle": "normal"
+				"fontStyle": ""
 			}
 		},
 		{

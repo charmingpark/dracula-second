@@ -1,7 +1,7 @@
 {
   "publisher": "charmingpark",
   "icon": "icon.png",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "name": "dracula-second",
   "displayName": "Dracula Second",
   "description": "A pastel-inspired Dracula color theme",
@@ -11,6 +11,9 @@
   "categories": [
     "Themes"
   ],
+  "extensionPack": [
+    "oderwat.indent-rainbow"
+  ],
   "contributes": {
     "themes": [
       {
@@ -18,6 +21,19 @@
         "uiTheme": "vs-dark",
         "path": "./themes/Dracula Second-color-theme.json"
       }
-    ]
-  }
+    ],
+    "configurationDefaults": {
+      "indentRainbow.indicatorStyle": "light",
+      "indentRainbow.lightIndicatorStyleLineWidth": 2,
+      "indentRainbow.colors": [
+        "rgba(255,121,198,0.35)",
+        "rgba(189,147,249,0.35)",
+        "rgba(139,233,253,0.35)",
+        "rgba(255,184,108,0.35)"
+      ]
+    }
+  },
+  "extensionPack": [
+    "oderwat.indent-rainbow"
+  ]
 }
